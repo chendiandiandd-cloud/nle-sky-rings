@@ -1,0 +1,50 @@
+{
+  "size": [
+    720,
+    1280
+  ],
+  "frames": 250,
+  "fps": 30,
+  "words": [
+    "A problem has been detected and Windows has been",
+    "shut down to prevent damage to your computer.",
+    "",
+    "FATAL_SYSTEM_ERROR",
+    "",
+    "If this is the first time you've seen this Stop",
+    "error screen, restart your computer. If this",
+    "screen appears again, follow these steps:",
+    "",
+    "Check to make sure any new hardware or software",
+    "is properly installed.",
+    "If this is a new installation, ask your hardware",
+    "or software manufacturer for any Windows updates",
+    "you might need.",
+    "",
+    "Technical information:",
+    "*** STOP: 0x0000001E (0x00000007, 0x00000004,",
+    "0x00000000, 0x00000000)",
+    "*** PFN_LIST_CORRUPT",
+    ""
+  ],
+  "name": "电塔上空的同心圆",
+  "slug": "nle-sky-rings",
+  "qa": [
+    5,
+    55,
+    113,
+    150,
+    193,
+    235
+  ],
+  "slots": 1,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words"
+  ],
+  "decode": [
+    0
+  ]
+}
